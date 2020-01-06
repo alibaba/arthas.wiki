@@ -28,3 +28,9 @@
 * [Q&A](https://github.com/alibaba/arthas/issues?utf8=%E2%9C%93&q=label%3Aquestion-answered+)
 * [编译调试/参与贡献](https://github.com/alibaba/arthas/blob/master/CONTRIBUTING.md)
 * [Release Notes](https://github.com/alibaba/arthas/releases)
+
+
+## Stargazers over time
+
+[![Stargazers over time](https://starchart.cc/alibaba/arthas.svg)](https://starchart.cc/alibaba/arthas)
+  
