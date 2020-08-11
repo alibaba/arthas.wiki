@@ -1,4 +1,5 @@
 ## English Docs
+* [Home](https://arthas.aliyun.com/)
 * [Online Tutorials(Recommend)](https://arthas.aliyun.com/doc/arthas-tutorials?language=en)
 * [User manual](https://arthas.aliyun.com/doc/en)
 * [Installation](https://arthas.aliyun.com/doc/en/install-detail.html)
@@ -16,8 +17,7 @@
 
 ## 中文文档
 
-* [实习生招聘！](https://mp.weixin.qq.com/s/VVSc_a3mLELW35lMH7rR0Q)
-* [招聘信息！](https://mp.weixin.qq.com/s/677GO-3kYx5ygG9rlOlfQg)
+* [首页](https://arthas.aliyun.com/)
 * [在线教程(推荐)](https://arthas.aliyun.com/doc/arthas-tutorials?language=cn)
 * [用户文档](https://arthas.aliyun.com/doc/)
 * [安装](https://arthas.aliyun.com/doc/install-detail.html)
