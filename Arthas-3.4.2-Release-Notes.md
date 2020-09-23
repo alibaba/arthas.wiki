@@ -1,3 +1,7 @@
+Issues: https://github.com/alibaba/arthas/milestone/23?closed=1
+
+Releases: https://github.com/alibaba/arthas/releases/tag/arthas-all-3.4.2
+
 ### 改进 dashboard/thread 命令CPU时间采样及统计方法
 
 原dashboard命令的一些问题：
