@@ -1,3 +1,5 @@
+**Arthas正在参加InfoQ组织的2020 年度十大开源新锐项目，请投Arthas一票！[直达](https://www.infoq.cn/talk/sQ7eKfv1KW1A0kUafBgv)**
+
 **Arthas正在参加开源中国2020年度项目评选，请投Arthas一票！[直达](https://www.oschina.net/project/top_cn_2020#arthas)**
 
 ## English Docs
@@ -19,6 +21,8 @@
 * [Release Notes](https://github.com/alibaba/arthas/releases)
 
 ## 中文文档
+
+**Arthas正在参加InfoQ组织的2020 年度十大开源新锐项目，请投Arthas一票！[直达](https://www.infoq.cn/talk/sQ7eKfv1KW1A0kUafBgv)**
 
 **Arthas正在参加开源中国2020年度项目评选，请投Arthas一票！[直达](https://www.oschina.net/project/top_cn_2020#arthas)**
 
