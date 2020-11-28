@@ -1,6 +1,4 @@
-**Arthas正在参加InfoQ组织的2020 年度十大开源新锐项目，请投Arthas一票！[直达](https://www.infoq.cn/talk/sQ7eKfv1KW1A0kUafBgv)**
 
-**Arthas正在参加开源中国2020年度项目评选，请投Arthas一票！[直达](https://www.oschina.net/project/top_cn_2020#arthas)**
 
 ## English Docs
 * [Home](https://arthas.aliyun.com/)
@@ -22,9 +20,7 @@
 
 ## 中文文档
 
-**Arthas正在参加InfoQ组织的2020 年度十大开源新锐项目，请投Arthas一票！[直达](https://www.infoq.cn/talk/sQ7eKfv1KW1A0kUafBgv)**
 
-**Arthas正在参加开源中国2020年度项目评选，请投Arthas一票！[直达](https://www.oschina.net/project/top_cn_2020#arthas)**
 
 * [首页](https://arthas.aliyun.com/)
 * [在线教程(推荐)](https://arthas.aliyun.com/doc/arthas-tutorials?language=cn)
