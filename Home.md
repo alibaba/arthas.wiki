@@ -43,5 +43,7 @@
 
 ## Stargazers over time
 
-[![Stargazers over time](https://starchart.cc/alibaba/arthas.svg)](https://starchart.cc/alibaba/arthas)
+<a href="https://github.com/alibaba/arthas/stargazers">
+        <img  alt="Star History Chart" src="https://api.star-history.com/svg?repos=alibaba/arthas&type=Date">
+      </a> 
   
